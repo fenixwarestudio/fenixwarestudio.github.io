@@ -1,11 +1,12 @@
 :root {
-  --bg: #07111f;
-  --bg-soft: #0f1b2d;
-  --text: #f4f7fb;
-  --muted: #9fb0c9;
-  --accent: #4f8cff;
-  --accent-2: #7c5cff;
-  --border: rgba(255, 255, 255, 0.12);
+  --bg: #0f0b10;
+  --bg-soft: #1a0f16;
+  --text: #f5f2ee;
+  --muted: #c9b8aa;
+  --accent: #8f0000;
+  --accent-2: #d0413a;
+  --accent-soft: rgba(143, 0, 0, 0.18);
+  --border: rgba(245, 242, 238, 0.12);
 }
 
 * {
@@ -20,7 +21,7 @@ html {
 
 body {
   font-family: 'Inter', sans-serif;
-  background: linear-gradient(135deg, var(--bg), #0d1728 70%, var(--bg-soft));
+  background: linear-gradient(135deg, var(--bg), #190713 68%, var(--bg-soft));
   color: var(--text);
   line-height: 1.6;
 }
@@ -37,7 +38,8 @@ a {
 .hero {
   min-height: 100vh;
   padding: 1.25rem 1.5rem 3rem;
-  background: radial-gradient(circle at top right, rgba(79, 140, 255, 0.28), transparent 30%);
+  background: linear-gradient(180deg, rgba(143, 0, 0, 0.22), transparent 35%),
+    radial-gradient(circle at top right, var(--accent-soft), transparent 26%);
 }
 
 .nav {
@@ -120,22 +122,25 @@ h1 {
 
 .btn {
   display: inline-block;
-  padding: 0.9rem 1.2rem;
+  padding: 0.95rem 1.3rem;
   border-radius: 999px;
-  font-weight: 600;
-  transition: transform 0.2s ease, background 0.2s ease;
+  font-weight: 700;
+  transition: transform 0.2s ease, background 0.2s ease, box-shadow 0.2s ease;
 }
 
 .btn:hover {
   transform: translateY(-2px);
+  box-shadow: 0 12px 24px rgba(143, 0, 0, 0.2);
 }
 
 .btn-primary {
   background: linear-gradient(90deg, var(--accent), var(--accent-2));
+  color: white;
+  box-shadow: 0 10px 22px rgba(143, 0, 0, 0.25);
 }
 
 .btn-secondary {
-  background: rgba(255, 255, 255, 0.08);
+  background: rgba(255, 242, 238, 0.1);
   border: 1px solid var(--border);
 }
 
@@ -143,11 +148,11 @@ h1 {
 .card,
 .project,
 .contact-box {
-  background: rgba(255, 255, 255, 0.06);
-  border: 1px solid var(--border);
-  backdrop-filter: blur(12px);
+  background: rgba(255, 242, 238, 0.08);
+  border: 1px solid rgba(255, 242, 238, 0.12);
+  backdrop-filter: blur(18px);
   border-radius: 24px;
-  box-shadow: 0 12px 40px rgba(0, 0, 0, 0.2);
+  box-shadow: 0 16px 48px rgba(0, 0, 0, 0.22);
 }
 
 .hero-card {
@@ -203,6 +208,11 @@ h1 {
 
 .section-header h2 {
   font-size: clamp(1.5rem, 3vw, 2.2rem);
+}
+
+.section-header h2,
+.section-header .eyebrow {
+  color: #f4ede6;
 }
 
 .cards,
