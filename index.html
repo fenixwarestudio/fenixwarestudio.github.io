@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Empresa especializada en desarrollo web, apps y soluciones digitales personalizadas."
+    />
+    <title>NovaTech Studio | Desarrollo Digital</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="hero">
+      <nav class="nav">
+        <a class="brand" href="#inicio">NovaTech Studio</a>
+        <button class="menu-toggle" aria-label="Abrir menú" aria-expanded="false">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+        <div class="nav-links">
+          <a href="#servicios">Servicios</a>
+          <a href="#proyectos">Proyectos</a>
+          <a href="#contacto">Contacto</a>
+        </div>
+      </nav>
+
+      <div class="hero-content" id="inicio">
+        <div>
+          <p class="eyebrow">Desarrollo web y software a medida</p>
+          <h1>Transformamos ideas en productos digitales que impulsan tu negocio.</h1>
+          <p class="hero-copy">
+            Creamos sitios web modernos, apps escalables y experiencias digitales que conectan con tus clientes.
+          </p>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="#contacto">Solicitar cotización</a>
+            <a class="btn btn-secondary" href="#proyectos">Ver proyectos</a>
+          </div>
+        </div>
+        <div class="hero-card">
+          <h3>¿Qué podemos hacer por ti?</h3>
+          <ul>
+            <li>Landing pages y sitios corporativos</li>
+            <li>Plataformas e-commerce</li>
+            <li>Automatización y soluciones web</li>
+          </ul>
+        </div>
+      </div>
+    </header>
+
+    <main>
+      <section class="stats">
+        <article>
+          <strong>+50</strong>
+          <span>Proyectos entregados</span>
+        </article>
+        <article>
+          <strong>98%</strong>
+          <span>Satisfacción del cliente</span>
+        </article>
+        <article>
+          <strong>24/7</strong>
+          <span>Soporte y seguimiento</span>
+        </article>
+      </section>
+
+      <section class="section" id="servicios">
+        <div class="section-header">
+          <p class="eyebrow">Servicios</p>
+          <h2>Soluciones digitales completas para crecer</h2>
+        </div>
+        <div class="cards">
+          <article class="card">
+            <h3>Diseño web</h3>
+            <p>Interfaces limpias, modernas y optimizadas para conversiones.</p>
+          </article>
+          <article class="card">
+            <h3>Desarrollo frontend</h3>
+            <p>Experiencias rápidas y responsivas con HTML, CSS, JavaScript y React.</p>
+          </article>
+          <article class="card">
+            <h3>Desarrollo backend</h3>
+            <p>APIs, bases de datos y automatizaciones para tus procesos.</p>
+          </article>
+        </div>
+      </section>
+
+      <section class="section section-alt" id="proyectos">
+        <div class="section-header">
+          <p class="eyebrow">Proyectos</p>
+          <h2>Casos de éxito que marcan la diferencia</h2>
+        </div>
+        <div class="projects">
+          <article class="project">
+            <h3>EcoMarket</h3>
+            <p>Tienda online con pagos integrados y gestión de inventario.</p>
+          </article>
+          <article class="project">
+            <h3>FinFlux</h3>
+            <p>Plataforma de seguimiento financiero con paneles en tiempo real.</p>
+          </article>
+          <article class="project">
+            <h3>HealthHub</h3>
+            <p>Portal de citas y atención médica con experiencia móvil-first.</p>
+          </article>
+        </div>
+      </section>
+
+      <section class="section contact-section" id="contacto">
+        <div class="section-header">
+          <p class="eyebrow">Contacto</p>
+          <h2>Hablemos de tu próximo proyecto</h2>
+        </div>
+        <div class="contact-box">
+          <form id="contact-form">
+            <input type="text" name="name" placeholder="Tu nombre" required />
+            <input type="email" name="email" placeholder="Tu correo" required />
+            <textarea name="message" placeholder="Cuéntanos tu idea" rows="4" required></textarea>
+            <button class="btn btn-primary" type="submit">Enviar mensaje</button>
+            <p id="form-message" class="form-message"></p>
+          </form>
+          <div class="contact-info">
+            <h3>NovaTech Studio</h3>
+            <p>hello@novatechstudio.com</p>
+            <p>+52 55 1234 5678</p>
+            <p>Ciudad de México · Remoto</p>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer>
+      <p>© <span id="year"></span> NovaTech Studio. Todos los derechos reservados.</p>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
