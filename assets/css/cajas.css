@@ -1,0 +1,151 @@
+/* === SECCIÓN 2: CARD GRID (Tarjetas) === */
+
+.card-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 30px;
+    padding: 8px;
+}
+
+.card-item {
+    background: var(--color-light, #fff);
+    padding: 40px;
+    border-radius: 8px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.05);
+}
+
+.icon-large {
+    font-size: 3em;
+    color: var(--color-primary, #e50914);
+    margin-bottom: 20px;
+}
+
+/* === SECCIÓN 3: INSIGNIA (Galería de Productos) === */
+
+.grid-gallery {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 25px;
+}
+
+/* Tarjeta estructurada con Flexbox para alineación vertical */
+.product-card {
+    background: #fff;
+    border-radius: 8px;
+    overflow: hidden;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+    transition: transform 0.3s;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+}
+
+.product-card:hover {
+    transform: translateY(-5px);
+}
+
+.product-card img {
+    width: 100%;
+    height: 250px;
+    object-fit: cover;
+    display: block;
+}
+
+.product-card h3 {
+    margin-top: 20px;
+    padding: 0 15px;
+}
+
+.product-card p {
+    padding: 15px;
+    flex-grow: 1; /* Mantiene la misma altura entre tarjetas */
+    color: #555;
+}
+
+/* Botón Centrado */
+.product-card .cta-button {
+    display: inline-block;
+    margin: 0 auto 20px auto;
+    padding: 10px 24px;
+    text-decoration: none;
+    border-radius: 5px;
+    background-color: var(--color-primary, #e50914);
+    color: #fff;
+    font-weight: 600;
+    transition: opacity 0.2s ease;
+}
+
+.product-card .cta-button:hover {
+    opacity: 0.9;
+}
+
+/* === MODAL DE INFORMACIÓN === */
+
+.modal-overlay {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0, 0, 0, 0.65);
+    backdrop-filter: blur(4px);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    opacity: 0;
+    pointer-events: none;
+    transition: opacity 0.3s ease;
+    z-index: 1000;
+}
+
+.modal-overlay.active {
+    opacity: 1;
+    pointer-events: auto;
+}
+
+.modal-container {
+    background: #fff;
+    padding: 30px;
+    border-radius: 12px;
+    max-width: 550px;
+    width: 90%;
+    position: relative;
+    transform: translateY(-20px);
+    transition: transform 0.3s ease;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3);
+}
+
+.modal-overlay.active .modal-container {
+    transform: translateY(0);
+}
+
+.close-modal-btn {
+    position: absolute;
+    top: 15px;
+    right: 20px;
+    background: none;
+    border: none;
+    font-size: 2rem;
+    color: #333;
+    cursor: pointer;
+    line-height: 1;
+}
+
+.modal-container img {
+    width: 100%;
+    height: 220px;
+    object-fit: cover;
+    border-radius: 6px;
+    margin-bottom: 20px;
+}
+
+.modal-container h3 {
+    margin-bottom: 12px;
+    font-size: 1.5rem;
+}
+
+.modal-container p {
+    color: #444;
+    line-height: 1.6;
+}

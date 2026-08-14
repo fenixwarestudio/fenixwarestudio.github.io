@@ -1,0 +1,17 @@
+
+@font-face {
+    font-family:"muestra_1";
+	src:url("../fonts/OpenSans-Italic-VariableFont_wdth\,wght.ttf")format("truetype");
+
+}
+
+@font-face {
+    font-family:"muestra_2";
+	src:url("../fonts/Montserrat-VariableFont_wght.ttf")format("truetype");
+
+}
+
+@font-face {
+    font-family:"muestra_3";
+	src:url("../fonts/GeistPixel-Regular-VariableFont_ELSH.ttf")format("truetype");
+}

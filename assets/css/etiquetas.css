@@ -1,0 +1,90 @@
+/* CSS Document */
+.fs-logo-wrap
+    {
+		display:flex;
+		align-items:center;
+		justify-content:flex-start;
+		margin:0;
+		padding:0;
+		flex:0 0 auto;
+	}
+
+.fs-logo-area
+    {
+		display:flex;
+		align-items:center;
+		justify-content:flex-start;
+		flex:0 0 auto;
+		padding-left:0;
+	}
+
+.fs-logo
+    {
+		width:260px;
+		height:90px;
+		margin:0;
+		padding:0;
+		background-image:url(../img/oficial.png);	
+		background-repeat: no-repeat;
+		background-position:left center;
+		background-size:contain;
+	}
+
+	
+.fs-footer-titulos
+    {
+		font-family:"muestra_3";
+		font-size:25px;
+		font:bold;
+		background-color:#333333;	
+		color:#FFF;
+		width:250px;
+		text-align:center;
+		border-radius:7px;
+		border:#FFF dotted;
+	}
+.fs-contacto-texto
+   {
+		color:#FFFFFF;
+		font-size:17px;
+		text-align:justify;
+	}
+	
+.fs-cuadro-titulo
+	{
+		font-family:"muestra_3";
+		font-size:22px;
+		text-align:center;
+		color:#333;
+		margin:16px 16px 10px 16px;
+ 	}
+.fs-texto-marcos
+	{
+		font-family:Georgia, "Times New Roman", Times, serif;
+		font-size:16px;
+		color:#666;
+		text-align:center;
+		margin:0 18px 16px 18px;
+		line-height:1.6;
+	}
+	
+.fs-margenes
+	{
+		margin:2px 4px 3px 4px;
+	}
+
+.fs-footer-creditos
+    {
+		font-family:"muestra_3";
+		font-size:16px;
+		font:bold;
+		background-color:#333333;	
+		color:#FFF;
+		width:90%;
+		max-width:900px;
+		text-align:center;
+		border-radius:7px;
+		border:1px dotted #FFF;
+		padding:10px 20px;
+		margin:10px auto 0;
+	}

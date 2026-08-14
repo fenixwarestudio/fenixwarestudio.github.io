@@ -1,0 +1,141 @@
+@charset "utf-8";
+/* CSS Document */
+@import url("fonts.css");
+@import url("cajas.css");
+@import url("etiquetas.css");
+@import url("banners.css");
+@import url("header.css");
+@import url("footer.css");
+@import url("body.css");
+
+
+ /* ========================================= */
+/* 🎨 Variables Globales (Tema e Identidad)   */
+/* ========================================= */
+
+:root {
+    --color-primary: #8F0000; /* Rojo corporativo - El rojo vibrante */
+    --color-secondary: #FFA000; /* Naranja para acentos CTA secundarios */
+    --color-dark: #1a1a1a;       /* Negro casi absoluto */
+    --color-light: #ffffff;     /* Blanco puro del body */
+    --color-text: #333333;      /* Gris oscuro para párrafos */
+    --padding-section: 80px;   /* Espaciado vertical uniforme de secciones */
+}
+
+/* ========================================= */
+/* 🌐 Reset y Estilos Base                   */
+/* ========================================= */
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+    line-height: 1.6;
+    color: var(--color-text);
+    background-color: var(--color-light); /* BODY BLANCO */
+}
+
+/* Contenedor principal que centra y limita el ancho de contenido */
+.container {
+    width: 90%;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+h2, h3, h4 {
+    color: var(--color-dark);
+    text-align: center;
+}
+
+
+
+/* ========================================= */
+/* 🟢 SECCIONES Y COMPONENTES (Body Blanco)   */
+/* ========================================= */
+
+.section-padding {
+    padding: var(--padding-section) 0;
+}
+
+.section-padding h2{
+  padding: 10px;
+}
+
+/* Estilo alternativo para separación visual de las secciones */
+.alt-background {
+    background-color: #f9f9f9; /* Gris muy claro en la sección de tarjetas */
+}
+
+
+/* === CTA Button Styling (Botones de Llamada a la Acción) === */
+.cta-button {
+    display: inline-block;
+    padding: 12px 30px;
+    border-radius: 5px;
+    text-decoration: none;
+    font-weight: bold;
+    transition: transform 0.3s, background-color 0.3s;
+    margin-top: 20px;
+}
+
+.primary-btn {
+    background-color: var(--color-primary); /* Rojo principal */
+    color: var(--color-light);
+    border: none;
+}
+.primary-btn:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 5px 10px rgba(211, 47, 47, 0.3);
+}
+
+/* Botón secundario para tarjetas y enlaces de servicio */
+.secondary-btn {
+     background-color: var(--color-secondary); /* Naranja secundario */
+    color: var(--color-dark);
+    border: none;
+}
+.secondary-btn:hover {
+    background-color: #ffc107; 
+}
+
+/* Botón terciario para insignias */
+.tertiary-btn {
+     background-color: var(--color-primary); /* Rojo para insignias */
+    color: var(--color-light);
+    border: none;
+}
+
+
+
+
+/* ========================================= */
+/* 📱 MEDIA QUERIES (Adaptabilidad)         */
+/* ========================================= */
+
+@media (max-width: 768px) {
+    /* Header ajustado para móviles */
+    .header-content {
+        flex-direction: column;
+        gap: 15px;
+        text-align: center;
+    }
+    .main-nav ul {
+        padding: 0;
+        justify-content: space-around;
+    }
+
+    /* Carousel en Móvil */
+    .carousel-item {
+        flex: 0 0 90%; /* Casi el ancho completo para tener espacio de separación */
+        text-align: center;
+    }
+     .left-arrow, .right-arrow {
+        /* Opcional: puedes ocultar las flechas y usar puntos indicadores si es mejor UX en móvil */
+        display: none; 
+    }
+    /* El footer se adapta automáticamente al estar en columna (flex-direction: column) */
+}

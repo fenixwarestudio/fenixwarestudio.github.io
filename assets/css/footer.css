@@ -1,0 +1,93 @@
+/* ========================================= */
+/* ⚫ FOOTER (Negro Opaco) - LAYOUT VERTICAL   */
+/* ========================================= */
+
+.main-footer {
+    background-color: rgba(26, 26, 26, 0.95); /* Negro opaco con transparencia sutil */
+    color: #aaaaaa;
+    padding: 30px;
+}
+
+/* CLAVE: Convierte el layout de columnas a líneas verticales de bloques */
+.footer-grid {
+    display: flex;
+    flex-direction: column; /* <-- ¡APILAMIENTO VERTICAL! */
+    gap: 40px; /* Espacio de separación entre los tres bloques principales */
+    margin-bottom: 40px;
+}
+
+/* Aseguramos que cada bloque ocupe el ancho total para la verticalidad */
+.footer-info, .footer-contact, .footer-social {
+    width: 100%; 
+}
+
+
+.footer-info h3, .footer-contact h4, .footer-social h4 {
+    color: var(--color-secondary);
+    font-size: 1.2em;
+    margin-bottom: 20px;
+}
+
+/* Estilos del Formulario de Contacto */
+.contact-form {
+    display: flex;
+    flex-direction: column; 
+    gap: 15px;
+}
+
+.input-group {
+    margin-bottom: 10px;
+}
+
+.input-group label {
+    display: block;
+    color: #ffc107; 
+    font-size: 0.9em;
+    margin-bottom: 5px;
+    font-weight: bold;
+}
+
+.contact-form input[type="text"],
+.contact-form input[type="email"],
+.contact-form textarea {
+    width: 100%;
+    padding: 12px;
+    border: none;
+    border-radius: 4px;
+    background-color: rgba(255, 255, 255, 0.1); /* Fondo translúcido */
+    color: #ffffff;
+    font-size: 1em;
+    transition: background-color 0.3s;
+}
+
+.contact-form input[type="text"]:focus,
+.contact-form input[type="email"]:focus,
+.contact-form textarea:focus {
+    background-color: rgba(255, 255, 255, 0.2);
+    outline: none;
+}
+
+/* Botón de envío reducido para el formulario */
+.small-form-btn {
+    width: 100%;
+    padding: 10px;
+    margin-top: 5px;
+}
+
+
+/* Estilos Sociales (No cambian) */
+.footer-social a {
+    color: var(--color-secondary);
+    font-size: 2em;
+    margin-right: 15px;
+    transition: color 0.3s;
+
+}
+
+/* Copyright */
+.copyright {
+    text-align: center;
+    padding-top: 20px;
+    border-top: 1px solid rgba(255, 255, 255, 0.1);
+    font-size: 0.9em;
+}

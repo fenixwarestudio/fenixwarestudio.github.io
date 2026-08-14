@@ -1,0 +1,236 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="icon" href="oficial.ico">
+    <title>Fenixware Studio | Portafolio de Soluciones Empresariales</title>
+    <!-- Enlazamos nuestra hoja de estilos -->
+    <link rel="stylesheet" href="./assets/css/index.css">
+    <!-- Iconos de Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body class="page-body">
+
+    <!-- 🔴 HEADER: Bloque de Navegación -->
+    <header class="main-header">
+        <div class="container header-content">
+            <a href="index.html" class="logo">
+                <img src="./assets/img/oficial.png" alt="Fenixware Studio Logo" class="logo-img">
+                <span>Fenixware Studio</span>
+            </a>
+            <nav class="main-nav">
+                <ul>
+                    <li><a href="./products.html">Productos</a></li>
+                    <li><a href="./services.html">Servicios</a></li>
+                    <li><a href="#contacto" class="active">Contacto</a></li> 
+                    <li><a href="./us.html">Aportes</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- ⚪ MAIN BODY: Contenido Principal -->
+    <main class="body-content">
+
+        <!-- SECCIÓN 1: CARRUSEL DE BANNERS (4 PRODUCTOS) -->
+        <div class="carousel-container banner-carousel-section">
+            <input type="radio" name="carousel" id="slide1" checked>
+            <input type="radio" name="carousel" id="slide2" class="hidden">
+            <input type="radio" name="carousel" id="slide3" class="hidden">
+            <input type="radio" name="carousel" id="slide4" class="hidden">
+
+            <div class="carousel-slides">
+                <!-- Banner 1: ERP -->
+                <div class="slide slide-1">
+                    <div class="slide-overlay"></div>
+                    <div class="slide-content">
+                        <h2>ERP Corporativo de Alta Escalabilidad</h2>
+                        <p>Centraliza finanzas, inventarios y operaciones en una plataforma unificada para tu empresa.</p>
+                        <a href="#seccion-valor" class="cta-button primary-btn banner-cta">Conocer ERP</a>
+                    </div>
+                </div>
+
+                <!-- Banner 2: POS -->
+                <div class="slide slide-2">
+                    <div class="slide-overlay"></div>
+                    <div class="slide-content">
+                        <h2>Sistema Punto de Venta (POS)</h2>
+                        <p>Agiliza tus ventas en mostrador, control de caja y facturación con velocidad y estabilidad.</p>
+                        <a href="#seccion-valor" class="cta-button primary-btn banner-cta">Ver Solución POS</a>
+                    </div>
+                </div>
+
+                <!-- Banner 3: App Música -->
+                <div class="slide slide-3">
+                    <div class="slide-overlay"></div>
+                    <div class="slide-content">
+                        <h2>Reproductor de Música Multiplataforma</h2>
+                        <p>Experiencia de audio de alto rendimiento, gestión de bibliotecas y sonido envolvente.</p>
+                        <a href="#seccion-valor" class="cta-button primary-btn banner-cta">Explorar App</a>
+                    </div>
+                </div>
+
+                <!-- Banner 4: IDE IA -->
+                <div class="slide slide-4">
+                    <div class="slide-overlay"></div>
+                    <div class="slide-content">
+                        <h2>IDE con Inteligencia Artificial Integrada</h2>
+                        <p>Acelera la creación de software con un entorno de desarrollo guiado por orquestación IA local.</p>
+                        <a href="#seccion-valor" class="cta-button primary-btn banner-cta">Descubrir IDE</a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Indicadores inferiores -->
+            <div class="carousel-indicators">
+                <label for="slide1" class="indicator"></label>
+                <label for="slide2" class="indicator"></label>
+                <label for="slide3" class="indicator"></label>
+                <label for="slide4" class="indicator"></label>
+            </div>
+        </div>
+
+        <!-- SECCIÓN 2: CATÁLOGO DE PRODUCTOS (GRID DE CARDS) -->
+        <section id="seccion-valor" class="section-padding alt-background">
+            <div class="container">
+                <h2>Catálogo de Soluciones de Software</h2>
+                <p style="text-align: center; margin-bottom: 40px; color: #666;">Diseñamos y construimos tecnología nativa orientada al rendimiento, la productividad y el valor de negocio.</p>
+                
+                <div class="card-grid">
+                    <!-- Producto 1: ERP -->
+                    <div class="card-item product-card">
+                        <i class="fas fa-chart-line icon-large"></i>
+                        <h3>ERP Corporativo</h3>
+                        <p>Gestión integral de finanzas, inventarios, compras y facturación con trazabilidad completa y arquitectura en la nube.</p>
+                        <a href="#" class="cta-button secondary-btn open-modal-btn" 
+                           data-title="ERP Corporativo Avanzado"
+                           data-img="https://images.unsplash.com/photo-1460925895917-afdab827c52f?auto=format&fit=crop&w=800&q=80"
+                           data-desc="Columna vertebral para la gestión empresarial. Ofrece control multidominio de inventarios, contabilidad en tiempo real, emisión de facturación electrónica y paneles ejecutivos con métricas consolidadas. Ideal para empresas en crecimiento y corporativos.">
+                           Más Información
+                        </a>
+                    </div>
+
+                    <!-- Producto 2: POS -->
+                    <div class="card-item product-card">
+                        <i class="fas fa-cash-register icon-large"></i>
+                        <h3>Sistema POS (Punto de Venta)</h3>
+                        <p>Cobros ultrarrápidos, sincronización de inventario en tiempo real, múltiples métodos de pago y soporte offline.</p>
+                        <a href="#" class="cta-button secondary-btn open-modal-btn" 
+                           data-title="Sistema POS para Comercio y Servicios"
+                           data-img="https://images.unsplash.com/photo-1556742049-0a674686411d?auto=format&fit=crop&w=800&q=80"
+                           data-desc="Diseñado para la máxima velocidad en caja. Soporta lector de código de barras, impresoras térmicas, aperturas/cierres de turno, facturación rápida y funciona incluso si falla la conexión a internet mediante sincronización diferida.">
+                           Más Información
+                        </a>
+                    </div>
+
+                    <!-- Producto 3: App Música -->
+                    <div class="card-item product-card">
+                        <i class="fas fa-music icon-large"></i>
+                        <h3>App Móvil de Música</h3>
+                        <p>Reproductor móvil nativo de alta fidelidad, ecualización avanzada, soporte para MIDI y gestión local/cloud.</p>
+                        <a href="#" class="cta-button secondary-btn open-modal-btn" 
+                           data-title="Reproductor de Audio Multiplataforma"
+                           data-img="https://images.unsplash.com/photo-1511671782779-c97d3d27a1d4?auto=format&fit=crop&w=800&q=80"
+                           data-desc="Aplicación móvil nativa optimizada para reproducción continua, procesamiento de señal digital (DSP), integración con periféricos MIDI, generación de listas inteligentes y soporte para reproducción de alta resolución offline.">
+                           Más Información
+                        </a>
+                    </div>
+
+                    <!-- Producto 4: IDE con IA -->
+                    <div class="card-item product-card">
+                        <i class="fas fa-code icon-large"></i>
+                        <h3>IDE de Desarrollo con IA</h3>
+                        <p>Entorno de desarrollo de nueva generación con orquestación de LLMs locales y autocompletado consciente del contexto.</p>
+                        <a href="#" class="cta-button secondary-btn open-modal-btn" 
+                           data-title="IDE con Asistencia de IA Integrada"
+                           data-img="https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80"
+                           data-desc="Un IDE diseñado para desarrolladores exigentes. Integra un motor de inteligencia artificial supervisado para refactorización de código, generación de arquitectura basada en intenciones, pruebas unitarias automáticas y ejecución de modelos locales con máxima privacidad.">
+                           Más Información
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- SECCIÓN 3: DETALLE DESTACADO -->
+        <section id="seccion-insignia" class="section-padding">
+            <div class="container">
+                <h2>Infraestructura Integrada Fenixware Studio</h2>
+                <p style="text-align: center; margin-bottom: 60px;">Todas nuestras herramientas están concebidas para comunicarse entre sí, asegurando rendimiento, soberanía de datos y una experiencia fluida.</p>
+                
+                <div class="product-card insignia" id="producto-erp">
+                    <img src="https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=1200&q=80" alt="Ecosistema Integrado Fenixware">
+                    <h3 style="color: var(--color-primary);">Ecosistema de Software Modular</h3>
+                    <p>Desde el punto de venta en tienda física (POS) conectado con la contabilidad en tiempo real (ERP), hasta herramientas especializadas para desarrolladores e industrias creativas.</p>
+                    <a href="#contacto" class="cta-button tertiary-btn">Agendar una Demostración</a>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- ⚫ FOOTER: Negro Opaco -->
+    <footer class="main-footer">
+        <div class="container footer-grid">
+            
+            <!-- BLOQUE 1: Información de la Empresa -->
+            <div class="footer-info">
+                <h3>Potencia tu negocio hoy mismo.</h3>
+                <p>
+                    Impulsamos la innovación a través de la tecnología teniendo siempre a nuestros clientes en el centro. 
+                    Te ayudamos a potenciar tu negocio optimizando tiempos y recursos. Hacemos más que soluciones empresariales: 
+                    hacemos que la tecnología sea parte de tu vida diaria. Tu crecimiento es nuestro verdadero valor agregado.
+                </p>
+            </div>
+
+            <!-- BLOQUE 2: Formulario de Contacto -->
+            <div class="footer-contact" id="contacto">
+                <h4>¿Necesitas Hablar con Nosotros?</h4>
+                <p>Déjanos un mensaje y descubramos juntos cómo optimizar los tiempos y recursos de tu empresa.</p>
+                <form action="https://formspree.io/f/xaeweglb" method="POST" class="contact-form"> 
+                    <div class="input-group">
+                        <label for="email_name">Tu Correo Electrónico:</label>
+                        <input type="email" id="email_name" name="email" required placeholder="ejemplo@empresa.com">
+                    </div>
+
+                    <div class="input-group">
+                        <label for="message_content">Consulta o Proyecto:</label>
+                        <textarea id="message_content" name="mensaje" rows="4" placeholder="Describe brevemente el producto o servicio sobre el que deseas consultar..."></textarea>
+                    </div>
+
+                    <button type="submit" class="cta-button primary-btn small-form-btn">Enviar Solicitud</button>
+                </form>
+            </div>
+
+            <!-- BLOQUE 3: Redes Sociales -->
+            <div class="footer-social">
+                <center>
+                    <div class="social-links">
+                        <a href="#" title="LinkedIn"><i class="fab fa-linkedin"></i></a>
+                        <a href="#" title="Twitter/X"><i class="fab fa-twitter"></i></a>
+                        <a href="#" title="Instagram"><i class="fab fa-instagram"></i></a>
+                    </div>
+                </center>
+            </div>
+
+        </div>
+
+        <div class="copyright">
+            &copy; 2026 Fenixware Studio. Todos los derechos reservados.
+        </div>
+    </footer>
+
+    <!-- ESTRUCTURA DEL MODAL REUTILIZABLE -->
+    <div id="product-modal" class="modal-overlay">
+        <div class="modal-container">
+            <button class="close-modal-btn" aria-label="Cerrar modal">&times;</button>
+            <img id="modal-img" src="" alt="Imagen del Producto">
+            <h3 id="modal-title"></h3>
+            <p id="modal-desc"></p>
+        </div>
+    </div>
+
+    <script src="assets/js/scripts.js"></script>
+</body>
+</html>
