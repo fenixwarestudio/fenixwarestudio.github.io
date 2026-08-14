@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="icon" href="oficial.ico">
+    <title>Fenixware Studio | Servicios Profesionales de TI</title>
+    <!-- Enlazamos nuestra hoja de estilos -->
+    <link rel="stylesheet" href="./assets/css/index.css">
+    <!-- Iconos de Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body class="page-body">
+
+    <!-- 🔴 HEADER: Bloque de Navegación -->
+    <header class="main-header">
+        <div class="container header-content">
+            <a href="index.html" class="logo">
+                <img src="./assets/img/oficial.png" alt="Fenixware Studio Logo" class="logo-img">
+                <span>Fenixware Studio</span>
+            </a>
+            <nav class="main-nav">
+                <ul>
+                    <li><a href="./products.html">Productos</a></li>
+                    <li><a href="./services.html" class="active">Servicios</a></li>
+                    <li><a href="#contacto">Contacto</a></li> 
+                    <li><a href="./us.html">Aportes</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- ⚪ MAIN BODY: Contenido Principal -->
+    <main class="body-content">
+
+        <!-- SECCIÓN 1: CARRUSEL DE BANNERS (3 SERVICIOS PRINCIPALES) -->
+        <div class="carousel-container banner-carousel-section">
+            <input type="radio" name="carousel" id="slide1" checked>
+            <input type="radio" name="carousel" id="slide2" class="hidden">
+            <input type="radio" name="carousel" id="slide3" class="hidden">
+
+            <div class="carousel-slides">
+                <!-- Banner 1: Multiplataforma -->
+                <div class="slide slide-1">
+                    <div class="slide-overlay"></div>
+                    <div class="slide-content">
+                        <h2>Sistemas Empresariales Multiplataforma</h2>
+                        <p>Despliegue de aplicaciones nativas y web orientadas a alto rendimiento, accesibles desde cualquier dispositivo.</p>
+                        <a href="#seccion-valor" class="cta-button primary-btn banner-cta">Ver Servicios</a>
+                    </div>
+                </div>
+
+                <!-- Banner 2: Software a la Medida -->
+                <div class="slide slide-2">
+                    <div class="slide-overlay"></div>
+                    <div class="slide-content">
+                        <h2>Desarrollo de Software a la Medida</h2>
+                        <p>Diseñamos y construimos soluciones adaptadas a la lógica y flujos de trabajo específicos de tu empresa.</p>
+                        <a href="#seccion-valor" class="cta-button primary-btn banner-cta">Explorar Soluciones</a>
+                    </div>
+                </div>
+
+                <!-- Banner 3: Consultoría de TI -->
+                <div class="slide slide-3">
+                    <div class="slide-overlay"></div>
+                    <div class="slide-content">
+                        <h2>Consultoría y Arquitectura de TI</h2>
+                        <p>Asesoría especializada para optimizar infraestructura, migración a la nube y modernización de sistemas.</p>
+                        <a href="#seccion-valor" class="cta-button primary-btn banner-cta">Solicitar Asesoría</a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Indicadores inferiores -->
+            <div class="carousel-indicators">
+                <label for="slide1" class="indicator"></label>
+                <label for="slide2" class="indicator"></label>
+                <label for="slide3" class="indicator"></label>
+            </div>
+        </div>
+
+        <!-- SECCIÓN 2: CATÁLOGO DE SERVICIOS (GRID DE CARDS) -->
+        <section id="seccion-valor" class="section-padding alt-background">
+            <div class="container">
+                <h2>Servicios Especializados en Ingenería de Software</h2>
+                <p style="text-align: center; margin-bottom: 40px; color: #666;">Acompañamos a tu empresa en cada etapa del ciclo de vida tecnológico, asegurando soberanía, escalabilidad y eficiencia operativa.</p>
+                
+                <div class="card-grid">
+                    <!-- Servicio 1: Multiplataforma -->
+                    <div class="card-item product-card">
+                        <i class="fas fa-desktop icon-large"></i>
+                        <h3>Desarrollo Multiplataforma</h3>
+                        <p>Construcción de aplicaciones nativas para escritorio (Windows/Linux/macOS), móviles y web integrados bajo un código base eficiente.</p>
+                        <a href="#" class="cta-button secondary-btn open-modal-btn" 
+                           data-title="Desarrollo de Sistemas Empresariales Multiplataforma"
+                           data-img="https://images.unsplash.com/photo-1551288049-bebda4e38f71?auto=format&fit=crop&w=800&q=80"
+                           data-desc="Diseñamos ecosistemas multiplataforma unificados. Garantizamos que tus colaboradores y clientes puedan interactuar con el sistema desde aplicaciones de escritorio, móviles o navegadores web, manteniendo consistencia visual, seguridad y sincronización de datos en tiempo real.">
+                           Más Información
+                        </a>
+                    </div>
+
+                    <!-- Servicio 2: Software a la Medida -->
+                    <div class="card-item product-card">
+                        <i class="fas fa-cubes icon-large"></i>
+                        <h3>Software a la Medida</h3>
+                        <p>Creación de herramientas digitales desde cero, alineadas exactamente a tus reglas de negocio y procesos internos.</p>
+                        <a href="#" class="cta-button secondary-btn open-modal-btn" 
+                           data-title="Desarrollo de Software a la Medida"
+                           data-img="https://images.unsplash.com/photo-1522071820081-009f0129c71c?auto=format&fit=crop&w=800&q=80"
+                           data-desc="Cuando las soluciones comerciales no se adaptan a tu operación, construimos la solución exacta que necesitas. Analizamos tus procesos operativos, automatizamos tareas repetitivas e integramos bases de datos y APIs propietarias con metodologías de desarrollo ágiles y código limpio.">
+                           Más Información
+                        </a>
+                    </div>
+
+                    <!-- Servicio 3: Consultoría de TI -->
+                    <div class="card-item product-card">
+                        <i class="fas fa-user-gear icon-large"></i>
+                        <h3>Consultoría de TI</h3>
+                        <p>Evaluación de arquitectura, optimización de infraestructura, seguridad de la información y estrategia tecnológica.</p>
+                        <a href="#" class="cta-button secondary-btn open-modal-btn" 
+                           data-title="Consultoría en Tecnologías de la Información"
+                           data-img="https://images.unsplash.com/photo-1454165804606-c3d57bc86b40?auto=format&fit=crop&w=800&q=80"
+                           data-desc="Te ayudamos a tomar decisiones tecnológicas acertadas. Analizamos tu infraestructura actual, diagnosticamos cuellos de botella en el rendimiento, diseñamos arquitecturas escalables y te guiamos en procesos de transformación digital e integración de nube.">
+                           Más Información
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- SECCIÓN 3: METODOLOGÍA / ENFOQUE TÉCNICO -->
+        <section id="seccion-insignia" class="section-padding">
+            <div class="container">
+                <h2>Metodología Orientada a Resultados</h2>
+                <p style="text-align: center; margin-bottom: 60px;">Trabajamos bajo estándares rigurosos de arquitectura de software para garantizar proyectos entregados a tiempo, seguros y mantenibles.</p>
+                
+                <div class="product-card insignia" id="producto-erp">
+                    <img src="https://images.unsplash.com/photo-1531403009284-440f080d1e12?auto=format&fit=crop&w=1200&q=80" alt="Consultoría e Ingeniería de Software Fenixware">
+                    <h3 style="color: var(--color-primary);">Soluciones Robustas y Mantenibles</h3>
+                    <p>Aplicamos principios de diseño modular e ingeniería moderna para asegurar que el software evolucione al mismo ritmo que crece tu organización.</p>
+                    <a href="#contacto" class="cta-button tertiary-btn">Agendar Sesión de Diagnóstico</a>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- ⚫ FOOTER: Negro Opaco -->
+    <footer class="main-footer">
+        <div class="container footer-grid">
+            
+            <!-- BLOQUE 1: Información de la Empresa -->
+            <div class="footer-info">
+                <h3>Potencia tu negocio hoy mismo.</h3>
+                <p>
+                    Impulsamos la innovación a través de la tecnología teniendo siempre a nuestros clientes en el centro. 
+                    Te ayudamos a potenciar tu negocio optimizando tiempos y recursos. Hacemos más que soluciones empresariales: 
+                    hacemos que la tecnología sea parte de tu vida diaria. Tu crecimiento es nuestro verdadero valor agregado.
+                </p>
+            </div>
+
+            <!-- BLOQUE 2: Formulario de Contacto -->
+            <div class="footer-contact" id="contacto">
+                <h4>¿Necesitas Hablar con Nosotros?</h4>
+                <p>Déjanos un mensaje y descubramos juntos cómo optimizar los tiempos y recursos de tu empresa.</p>
+                <form action="https://formspree.io/f/xaeweglb" method="POST" class="contact-form"> 
+                    <div class="input-group">
+                        <label for="email_name">Tu Correo Electrónico:</label>
+                        <input type="email" id="email_name" name="email" required placeholder="ejemplo@empresa.com">
+                    </div>
+
+                    <div class="input-group">
+                        <label for="message_content">Consulta o Servicio de Interés:</label>
+                        <textarea id="message_content" name="mensaje" rows="4" placeholder="Platícanos sobre las necesidades de tu empresa o el servicio que requieres..."></textarea>
+                    </div>
+
+                    <button type="submit" class="cta-button primary-btn small-form-btn">Enviar Solicitud</button>
+                </form>
+            </div>
+
+            <!-- BLOQUE 3: Redes Sociales -->
+            <div class="footer-social">
+                <center>
+                    <div class="social-links">
+                        <a href="#" title="LinkedIn"><i class="fab fa-linkedin"></i></a>
+                        <a href="#" title="Twitter/X"><i class="fab fa-twitter"></i></a>
+                        <a href="#" title="Instagram"><i class="fab fa-instagram"></i></a>
+                    </div>
+                </center>
+            </div>
+
+        </div>
+
+        <div class="copyright">
+            &copy; 2026 Fenixware Studio. Todos los derechos reservados.
+        </div>
+    </footer>
+
+    <!-- ESTRUCTURA DEL MODAL REUTILIZABLE -->
+    <div id="product-modal" class="modal-overlay">
+        <div class="modal-container">
+            <button class="close-modal-btn" aria-label="Cerrar modal">&times;</button>
+            <img id="modal-img" src="" alt="Imagen del Servicio">
+            <h3 id="modal-title"></h3>
+            <p id="modal-desc"></p>
+        </div>
+    </div>
+
+    <script src="assets/js/scripts.js"></script>
+</body>
+</html>
