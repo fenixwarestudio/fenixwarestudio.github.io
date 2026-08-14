@@ -21,10 +21,17 @@
             </a>
             <nav class="main-nav">
                 <ul>
-                    <li><a href="./products.html">Productos</a></li>
-                    <li><a href="./services.html" class="active">Servicios</a></li>
-                    <li><a href="#contacto">Contacto</a></li> 
-                    <li><a href="./us.html">Aportes</a></li>
+                    <li><a href="./products.html" data-i18n="navProducts">Productos</a></li>
+                    <li><a href="./services.html" class="active" data-i18n="navServices">Servicios</a></li>
+                    <li><a href="#contacto" data-i18n="navContact">Contacto</a></li> 
+                    <li><a href="./us.html" data-i18n="navContributions">Aportes</a></li>
+                    <!-- Selector de Idioma -->
+                    <li>
+                        <select id="lang-selector" class="lang-dropdown" style="background: transparent; color: #fff; border: 1px solid rgba(255,255,255,0.3); border-radius: 4px; padding: 2px 6px; cursor: pointer;">
+                            <option value="es" style="color: #000;">ES</option>
+                            <option value="en" style="color: #000;">EN</option>
+                        </select>
+                    </li>
                 </ul>
             </nav>
         </div>
@@ -39,37 +46,8 @@
             <input type="radio" name="carousel" id="slide2" class="hidden">
             <input type="radio" name="carousel" id="slide3" class="hidden">
 
-            <div class="carousel-slides">
-                <!-- Banner 1: Multiplataforma -->
-                <div class="slide slide-1">
-                    <div class="slide-overlay"></div>
-                    <div class="slide-content">
-                        <h2>Sistemas Empresariales Multiplataforma</h2>
-                        <p>Despliegue de aplicaciones nativas y web orientadas a alto rendimiento, accesibles desde cualquier dispositivo.</p>
-                        <a href="#seccion-valor" class="cta-button primary-btn banner-cta">Ver Servicios</a>
-                    </div>
-                </div>
-
-                <!-- Banner 2: Software a la Medida -->
-                <div class="slide slide-2">
-                    <div class="slide-overlay"></div>
-                    <div class="slide-content">
-                        <h2>Desarrollo de Software a la Medida</h2>
-                        <p>Diseñamos y construimos soluciones adaptadas a la lógica y flujos de trabajo específicos de tu empresa.</p>
-                        <a href="#seccion-valor" class="cta-button primary-btn banner-cta">Explorar Soluciones</a>
-                    </div>
-                </div>
-
-                <!-- Banner 3: Consultoría de TI -->
-                <div class="slide slide-3">
-                    <div class="slide-overlay"></div>
-                    <div class="slide-content">
-                        <h2>Consultoría y Arquitectura de TI</h2>
-                        <p>Asesoría especializada para optimizar infraestructura, migración a la nube y modernización de sistemas.</p>
-                        <a href="#seccion-valor" class="cta-button primary-btn banner-cta">Solicitar Asesoría</a>
-                    </div>
-                </div>
-            </div>
+            <!-- Lista de Banners (Se inyecta dinámicamente) -->
+            <div class="carousel-slides" id="dynamic-services-carousel"></div>
 
             <!-- Indicadores inferiores -->
             <div class="carousel-indicators">
@@ -82,63 +60,25 @@
         <!-- SECCIÓN 2: CATÁLOGO DE SERVICIOS (GRID DE CARDS) -->
         <section id="seccion-valor" class="section-padding alt-background">
             <div class="container">
-                <h2>Servicios Especializados en Ingenería de Software</h2>
-                <p style="text-align: center; margin-bottom: 40px; color: #666;">Acompañamos a tu empresa en cada etapa del ciclo de vida tecnológico, asegurando soberanía, escalabilidad y eficiencia operativa.</p>
+                <h2 data-i18n="servicesCatalogTitle"></h2>
+                <p style="text-align: center; margin-bottom: 40px; color: #666;" data-i18n="servicesCatalogSub"></p>
                 
-                <div class="card-grid">
-                    <!-- Servicio 1: Multiplataforma -->
-                    <div class="card-item product-card">
-                        <i class="fas fa-desktop icon-large"></i>
-                        <h3>Desarrollo Multiplataforma</h3>
-                        <p>Construcción de aplicaciones nativas para escritorio (Windows/Linux/macOS), móviles y web integrados bajo un código base eficiente.</p>
-                        <a href="#" class="cta-button secondary-btn open-modal-btn" 
-                           data-title="Desarrollo de Sistemas Empresariales Multiplataforma"
-                           data-img="https://images.unsplash.com/photo-1551288049-bebda4e38f71?auto=format&fit=crop&w=800&q=80"
-                           data-desc="Diseñamos ecosistemas multiplataforma unificados. Garantizamos que tus colaboradores y clientes puedan interactuar con el sistema desde aplicaciones de escritorio, móviles o navegadores web, manteniendo consistencia visual, seguridad y sincronización de datos en tiempo real.">
-                           Más Información
-                        </a>
-                    </div>
-
-                    <!-- Servicio 2: Software a la Medida -->
-                    <div class="card-item product-card">
-                        <i class="fas fa-cubes icon-large"></i>
-                        <h3>Software a la Medida</h3>
-                        <p>Creación de herramientas digitales desde cero, alineadas exactamente a tus reglas de negocio y procesos internos.</p>
-                        <a href="#" class="cta-button secondary-btn open-modal-btn" 
-                           data-title="Desarrollo de Software a la Medida"
-                           data-img="https://images.unsplash.com/photo-1522071820081-009f0129c71c?auto=format&fit=crop&w=800&q=80"
-                           data-desc="Cuando las soluciones comerciales no se adaptan a tu operación, construimos la solución exacta que necesitas. Analizamos tus procesos operativos, automatizamos tareas repetitivas e integramos bases de datos y APIs propietarias con metodologías de desarrollo ágiles y código limpio.">
-                           Más Información
-                        </a>
-                    </div>
-
-                    <!-- Servicio 3: Consultoría de TI -->
-                    <div class="card-item product-card">
-                        <i class="fas fa-user-gear icon-large"></i>
-                        <h3>Consultoría de TI</h3>
-                        <p>Evaluación de arquitectura, optimización de infraestructura, seguridad de la información y estrategia tecnológica.</p>
-                        <a href="#" class="cta-button secondary-btn open-modal-btn" 
-                           data-title="Consultoría en Tecnologías de la Información"
-                           data-img="https://images.unsplash.com/photo-1454165804606-c3d57bc86b40?auto=format&fit=crop&w=800&q=80"
-                           data-desc="Te ayudamos a tomar decisiones tecnológicas acertadas. Analizamos tu infraestructura actual, diagnosticamos cuellos de botella en el rendimiento, diseñamos arquitecturas escalables y te guiamos en procesos de transformación digital e integración de nube.">
-                           Más Información
-                        </a>
-                    </div>
-                </div>
+                <!-- Tarjetas Inyectadas Dinámicamente -->
+                <div class="card-grid" id="dynamic-services-grid"></div>
             </div>
         </section>
 
         <!-- SECCIÓN 3: METODOLOGÍA / ENFOQUE TÉCNICO -->
         <section id="seccion-insignia" class="section-padding">
             <div class="container">
-                <h2>Metodología Orientada a Resultados</h2>
-                <p style="text-align: center; margin-bottom: 60px;">Trabajamos bajo estándares rigurosos de arquitectura de software para garantizar proyectos entregados a tiempo, seguros y mantenibles.</p>
+                <h2 data-i18n="methodologyTitle"></h2>
+                <p style="text-align: center; margin-bottom: 60px;" data-i18n="methodologySub"></p>
                 
                 <div class="product-card insignia" id="producto-erp">
                     <img src="https://images.unsplash.com/photo-1531403009284-440f080d1e12?auto=format&fit=crop&w=1200&q=80" alt="Consultoría e Ingeniería de Software Fenixware">
-                    <h3 style="color: var(--color-primary);">Soluciones Robustas y Mantenibles</h3>
-                    <p>Aplicamos principios de diseño modular e ingeniería moderna para asegurar que el software evolucione al mismo ritmo que crece tu organización.</p>
-                    <a href="#contacto" class="cta-button tertiary-btn">Agendar Sesión de Diagnóstico</a>
+                    <h3 style="color: var(--color-primary);" data-i18n="methodologyCardTitle"></h3>
+                    <p data-i18n="methodologyCardDesc"></p>
+                    <a href="#contacto" class="cta-button tertiary-btn" data-i18n="methodologyBtn"></a>
                 </div>
             </div>
         </section>
@@ -151,30 +91,26 @@
             
             <!-- BLOQUE 1: Información de la Empresa -->
             <div class="footer-info">
-                <h3>Potencia tu negocio hoy mismo.</h3>
-                <p>
-                    Impulsamos la innovación a través de la tecnología teniendo siempre a nuestros clientes en el centro. 
-                    Te ayudamos a potenciar tu negocio optimizando tiempos y recursos. Hacemos más que soluciones empresariales: 
-                    hacemos que la tecnología sea parte de tu vida diaria. Tu crecimiento es nuestro verdadero valor agregado.
-                </p>
+                <h3 data-i18n="footerTitle"></h3>
+                <p data-i18n="footerText"></p>
             </div>
 
             <!-- BLOQUE 2: Formulario de Contacto -->
             <div class="footer-contact" id="contacto">
-                <h4>¿Necesitas Hablar con Nosotros?</h4>
-                <p>Déjanos un mensaje y descubramos juntos cómo optimizar los tiempos y recursos de tu empresa.</p>
+                <h4 data-i18n="contactTitle"></h4>
+                <p data-i18n="contactSubtext"></p>
                 <form action="https://formspree.io/f/xaeweglb" method="POST" class="contact-form"> 
                     <div class="input-group">
-                        <label for="email_name">Tu Correo Electrónico:</label>
-                        <input type="email" id="email_name" name="email" required placeholder="ejemplo@empresa.com">
+                        <label for="email_name" data-i18n="labelEmail"></label>
+                        <input type="email" id="email_name" name="email" required data-i18n-placeholder="placeholderEmail">
                     </div>
 
                     <div class="input-group">
-                        <label for="message_content">Consulta o Servicio de Interés:</label>
-                        <textarea id="message_content" name="mensaje" rows="4" placeholder="Platícanos sobre las necesidades de tu empresa o el servicio que requieres..."></textarea>
+                        <label for="message_content" data-i18n="labelMessageService"></label>
+                        <textarea id="message_content" name="mensaje" rows="4" data-i18n-placeholder="placeholderMessageServices"></textarea>
                     </div>
 
-                    <button type="submit" class="cta-button primary-btn small-form-btn">Enviar Solicitud</button>
+                    <button type="submit" class="cta-button primary-btn small-form-btn" data-i18n="submitBtn"></button>
                 </form>
             </div>
 
@@ -191,9 +127,7 @@
 
         </div>
 
-        <div class="copyright">
-            &copy; 2026 Fenixware Studio. Todos los derechos reservados.
-        </div>
+        <div class="copyright" data-i18n="copyrightServices"></div>
     </footer>
 
     <!-- ESTRUCTURA DEL MODAL REUTILIZABLE -->
@@ -206,6 +140,8 @@
         </div>
     </div>
 
+    <!-- Cargar solo el JS exclusivo para servicios -->
     <script src="assets/js/scripts.js"></script>
+    <script src="assets/js/services.js"></script>
 </body>
 </html>

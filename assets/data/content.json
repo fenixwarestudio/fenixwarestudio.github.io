@@ -1,0 +1,141 @@
+{
+  "ui": {
+    "navProducts": { "es": "Productos", "en": "Products" },
+    "navServices": { "es": "Servicios", "en": "Services" },
+    "navContact": { "es": "Contacto", "en": "Contact" },
+    "navContributions": { "es": "Aportes", "en": "Contributions" },
+    "sectionValorTitle": { "es": "¿Qué hace Fenixware? Tu Socio Tecnológico Integral.", "en": "What does Fenixware do? Your Comprehensive Tech Partner." },
+    "sectionInsigniaTitle": { "es": "Productos Insignia que Marcan la Diferencia", "en": "Flagship Products Making a Difference" },
+    "moreInfoBtn": { "es": "Más Info", "en": "More Info" },
+    "footerTitle": { "es": "Potencia tu negocio hoy mismo.", "en": "Power your business today." },
+    "footerText": {
+      "es": "Impulsamos la innovación a través de la tecnología teniendo siempre a nuestros clientes en el centro. Te ayudamos a potenciar tu negocio optimizando tiempos y recursos. Hacemos más que soluciones empresariales: hacemos que la tecnología sea parte de tu vida diaria. Tu crecimiento es nuestro verdadero valor agregado.",
+      "en": "We drive innovation through technology, always keeping our customers at the center. We help power your business by optimizing time and resources. We do more than enterprise solutions: we make technology part of your daily life. Your growth is our true added value."
+    },
+    "contactTitle": { "es": "¿Necesitas Hablar con Nosotros?", "en": "Need to Talk to Us?" },
+    "contactSubtext": {
+      "es": "Hacemos más que desarrollar soluciones empresariales: hacemos que la tecnología simplifique tu vida diaria. Déjanos un mensaje y descubramos juntos cómo optimizar los tiempos y recursos de tu empresa.",
+      "en": "We do more than build enterprise solutions: we make technology simplify your daily life. Leave us a message and let's discover together how to optimize your company's time and resources."
+    },
+    "labelEmail": { "es": "Tu Correo Electrónico:", "en": "Your Email Address:" },
+    "labelMessage": { "es": "Consulta o Proyecto:", "en": "Query or Project:" },
+    "placeholderEmail": { "es": "ejemplo@empresa.com", "en": "example@company.com" },
+    "placeholderMessage": {
+      "es": "Describe brevemente el proyecto que tienes en mente...",
+      "en": "Briefly describe the project you have in mind..."
+    },
+    "submitBtn": { "es": "Enviar Solicitud", "en": "Send Request" },
+    "copyright": { "es": "© 2024 Fenixware. Todos los derechos reservados.", "en": "© 2024 Fenixware. All rights reserved." }
+  },
+  "carousel": [
+    {
+      "id": "slide1",
+      "title": { "es": "Plataforma Cloud de Última Generación", "en": "Next-Generation Cloud Platform" },
+      "desc": {
+        "es": "Optimiza tus sistemas distribuidos con alto rendimiento y escalabilidad garantizada.",
+        "en": "Optimize your distributed systems with high performance and guaranteed scalability."
+      },
+      "link": "https://ejemplo.com/cloud",
+      "btnText": { "es": "Saber más", "en": "Learn More" }
+    },
+    {
+      "id": "slide2",
+      "title": { "es": "Arquitectura Multiplataforma", "en": "Multiplatform Architecture" },
+      "desc": {
+        "es": "Desarrolla aplicaciones robustas para escritorio y móviles desde un mismo código base.",
+        "en": "Build robust desktop and mobile applications from a single codebase."
+      },
+      "link": "https://ejemplo.com/arquitectura",
+      "btnText": { "es": "Ver Soluciones", "en": "View Solutions" }
+    },
+    {
+      "id": "slide3",
+      "title": { "es": "Automatización y Agentes AI", "en": "Automation and AI Agents" },
+      "desc": {
+        "es": "Implementa flujos de trabajo soberanos ejecutados localmente en tus propios entornos.",
+        "en": "Implement sovereign workflows executed locally within your own environments."
+      },
+      "link": "https://ejemplo.com/ai",
+      "btnText": { "es": "Explorar Documentación", "en": "Explore Documentation" }
+    }
+  ],
+  "valueCards": [
+    {
+      "icon": "fas fa-puzzle-piece",
+      "title": { "es": "Consultoría Estratégica", "en": "Strategic Consulting" },
+      "desc": {
+        "es": "Ayudamos a mapear y resolver los puntos de fricción en tu modelo de negocio, garantizando un crecimiento sostenible.",
+        "en": "We help map and solve friction points in your business model, ensuring sustainable growth."
+      },
+      "link": "./services.html",
+      "btnText": { "es": "Ver Servicios", "en": "View Services" }
+    },
+    {
+      "icon": "fas fa-code",
+      "title": { "es": "Desarrollo a Medida", "en": "Custom Development" },
+      "desc": {
+        "es": "Construimos plataformas digitales robustas, escalables y optimizadas para la mejor experiencia de usuario.",
+        "en": "We build robust, scalable digital platforms optimized for the best user experience."
+      },
+      "link": "./products.html",
+      "btnText": { "es": "Ver Portafolio", "en": "View Portfolio" }
+    },
+    {
+      "icon": "fas fa-chart-line",
+      "title": { "es": "Transformación Digital", "en": "Digital Transformation" },
+      "desc": {
+        "es": "Llevamos tu empresa del papel a la nube, integrando tecnología de punta para maximizar la eficiencia operativa.",
+        "en": "We take your business from paper to the cloud, integrating cutting-edge technology to maximize operational efficiency."
+      },
+      "link": "./us.html",
+      "btnText": { "es": "Contáctanos", "en": "Contact Us" }
+    }
+  ],
+  "insigniaProducts": [
+    {
+      "img": "https://media.istockphoto.com/id/2193427065/photo/enterprise-resource-planning-concept-businessman-using-tablet-and-laptop-for-business.jpg?s=1024x1024&w=is&k=20&c=u9rMmNprAJcWLUqqaBECtzpt_lz6XgWvvyDznT7Biyw=",
+      "modalImg": "./assets/img/img-barda-0001.jpg",
+      "alt": "Gestión de Identidad Corporativa Fenixware",
+      "title": { "es": "Empresarial", "en": "Enterprise" },
+      "shortDesc": {
+        "es": "Asegura la cohesión y reputación online de tu marca con sistemas robustos.",
+        "en": "Ensure brand cohesion and online reputation with robust systems."
+      },
+      "modalTitle": { "es": "Soluciones Empresariales", "en": "Enterprise Solutions" },
+      "modalDesc": {
+        "es": "Nuestra familia de aplicaciones que conforman el Kaise ERP, son las herramientas que te ayudan a administrar tu negocio, tu logística, tu dinero. Cada actualización trae más que mejoras es pensada para mejorar tu experiencia.",
+        "en": "Our suite of applications forming Kaise ERP provides the tools to manage your business, logistics, and finances. Every update delivers enhancements crafted to improve your overall experience."
+      }
+    },
+    {
+      "img": "https://fastly.picsum.photos/id/445/4256/2819.jpg?hmac=99qT1IPidZrzaXTgG1ixRRVwElWXUlNepU2k692G44c",
+      "modalImg": "./assets/img/img-barda-0002.jpg",
+      "alt": "Automatización de Procesos Empresariales",
+      "title": { "es": "Productividad", "en": "Productivity" },
+      "shortDesc": {
+        "es": "Digitaliza y agiliza cada proceso interno, reduciendo errores humanos y tiempos muertos.",
+        "en": "Digitize and streamline every internal process, reducing human errors and downtime."
+      },
+      "modalTitle": { "es": "Workflow Automatizado (BPM)", "en": "Automated Workflow (BPM)" },
+      "modalDesc": {
+        "es": "Digitaliza tus flujos de trabajo con nuestro motor BPM. Integra agentes de procesamiento, reduce costos operativos y genera trazabilidad completa de cada tarea ejecutada.",
+        "en": "Digitize your workflows with our BPM engine. Integrate processing agents, lower operational costs, and create end-to-end traceability for every executed task."
+      }
+    },
+    {
+      "img": "assets/img/img_platform_design_2.png",
+      "modalImg": "./assets/img/img-barda-0003.jpg",
+      "alt": "Inteligencia de Datos y BI",
+      "title": { "es": "Multiplataforma", "en": "Multiplatform" },
+      "shortDesc": {
+        "es": "Toma decisiones basadas en datos reales y predecibles, no en la intuición.",
+        "en": "Make decisions based on real, predictable data—not guesswork."
+      },
+      "modalTitle": { "es": "Data Analytics en Tiempo Real", "en": "Real-Time Data Analytics" },
+      "modalDesc": {
+        "es": "Sistemas de Business Intelligence diseñados para procesar métricas en tiempo real. Paneles dinámicos, alertas automáticas y reportes ejecutivos listos para la toma de decisiones.",
+        "en": "Business Intelligence systems designed to process real-time metrics. Dynamic dashboards, automated alerts, and executive reports ready for decision making."
+      }
+    }
+  ]
+}

@@ -1,0 +1,59 @@
+{
+  "ui": {
+    "navProducts": { "es": "Productos", "en": "Products" },
+    "navServices": { "es": "Servicios", "en": "Services" },
+    "navContact": { "es": "Contacto", "en": "Contact" },
+    "navContributions": { "es": "Nosotros", "en": "About Us" },
+    "usStoryTitle": { "es": "Arquitectura de Soluciones para la Empresa Moderna", "en": "Solution Architecture for the Modern Enterprise" },
+    "usStoryText": { 
+      "es": "Muchos negocios crecen orgánicamente hasta chocar contra su propia eficiencia. El crecimiento trae consigo complejidad operativa, desorganizando la información y limitando el potencial. Nosotros no vendemos código; diseñamos la infraestructura digital que permite a tu negocio crecer sin límites.", 
+      "en": "Many businesses grow organically until they hit a wall against their own efficiency. Growth brings operational complexity, cluttering information, and limiting potential. We don't just sell code; we design the digital infrastructure that allows your business to grow without limits." 
+    },
+    "usMethodologyTitle": { "es": "Nuestra Disciplina: De la Fricción a la Optimización Total", "en": "Our Discipline: From Friction to Total Optimization" },
+    "usPillar1Title": { "es": "Análisis Operacional", "en": "Operational Analysis" },
+    "usPillar1Desc": { 
+      "es": "Empezamos por el proceso. Mapeamos cada tarea, identificando los puntos de fricción y la pérdida real de recursos en tu operación actual.", 
+      "en": "We start with the process. We map out every task, identifying friction points and real resource losses in your current operations." 
+    },
+    "usPillar2Title": { "es": "Diseño de Arquitectura", "en": "Architecture Design" },
+    "usPillar2Desc": { 
+      "es": "Creamos un modelo digital del futuro. Definiendo módulos (ERP, CRM, BPM) que interactúen entre sí para crear una fuente única de verdad.", 
+      "en": "We create a digital blueprint of the future. Defining modules (ERP, CRM, BPM) that interact with each other to establish a single source of truth." 
+    },
+    "usPillar3Title": { "es": "Implementación Escalable", "en": "Scalable Implementation" },
+    "usPillar3Desc": { 
+      "es": "Desplegamos por fases. Minimiza el riesgo, mide el retorno de inversión (ROI) en ciclos cortos y asegura que el sistema crezca contigo.", 
+      "en": "We deploy in phases. Minimize risk, measure return on investment (ROI) in short cycles, and ensure the system grows alongside your business." 
+    },
+    "usDeclarationTitle": { "es": "Nuestra Fuerza Impulsora", "en": "Our Driving Force" },
+    "usMissionTitle": { "es": "[Misión] Nuestro Compromiso", "en": "[Mission] Our Commitment" },
+    "usMissionDesc": { 
+      "es": "Optimizar procesos y sistemas empresariales para generar crecimiento sostenible. Hacemos que la tecnología sea una extensión natural de su talento humano, eliminando fricciones y maximizando el potencial productivo.", 
+      "en": "Optimize enterprise processes and systems to generate sustainable growth. We make technology a natural extension of human talent, eliminating friction and maximizing productive potential." 
+    },
+    "usVisionTitle": { "es": "[Visión] El Futuro que Creamos", "en": "[Vision] The Future We Create" },
+    "usVisionDesc": { 
+      "es": "Ser reconocidos como el socio arquitectónico digital líder en Latinoamérica, creando la arquitectura de referencia para empresas globales que buscan eficiencia y transformación ininterrumpida.", 
+      "en": "To be recognized as the leading digital architecture partner in Latin America, creating reference frameworks for global companies seeking efficiency and uninterrupted transformation." 
+    },
+    "footerTitle": { "es": "Potencia tu negocio hoy mismo.", "en": "Power your business today." },
+    "footerText": {
+      "es": "Impulsamos la innovación a través de la tecnología teniendo siempre a nuestros clientes en el centro. Te ayudamos a potenciar tu negocio optimizando tiempos y recursos. Hacemos más que soluciones empresariales: hacemos que la tecnología sea parte de tu vida diaria. Tu crecimiento es nuestro verdadero valor agregado.",
+      "en": "We drive innovation through technology, always keeping our customers at the center. We help power your business by optimizing time and resources. We do more than enterprise solutions: we make technology part of your daily life. Your growth is our true added value."
+    },
+    "contactTitle": { "es": "¿Necesitas Hablar con Nosotros?", "en": "Need to Talk to Us?" },
+    "contactSubtext": {
+      "es": "Déjanos un mensaje y descubramos juntos cómo optimizar los tiempos y recursos de tu empresa.",
+      "en": "Leave us a message and let's discover together how to optimize your company's time and resources."
+    },
+    "labelEmail": { "es": "Tu Correo Electrónico:", "en": "Your Email Address:" },
+    "labelMessageUs": { "es": "Mensaje o Consulta:", "en": "Message or Inquiry:" },
+    "placeholderEmail": { "es": "ejemplo@empresa.com", "en": "example@company.com" },
+    "placeholderMessageUs": {
+      "es": "Escríbenos tus dudas o proyectos en mente...",
+      "en": "Write your questions or projects in mind..."
+    },
+    "submitBtn": { "es": "Enviar Solicitud", "en": "Send Request" },
+    "copyrightUs": { "es": "© 2026 Fenixware Studio. Todos los derechos reservados.", "en": "© 2026 Fenixware Studio. All rights reserved." }
+  }
+}
