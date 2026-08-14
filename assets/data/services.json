@@ -1,0 +1,116 @@
+{
+  "ui": {
+    "navProducts": { "es": "Productos", "en": "Products" },
+    "navServices": { "es": "Servicios", "en": "Services" },
+    "navContact": { "es": "Contacto", "en": "Contact" },
+    "navContributions": { "es": "Aportes", "en": "Contributions" },
+    "servicesCatalogTitle": { "es": "Servicios Especializados en Ingeniería de Software", "en": "Specialized Software Engineering Services" },
+    "servicesCatalogSub": { 
+      "es": "Acompañamos a tu empresa en cada etapa del ciclo de vida tecnológico, asegurando soberanía, escalabilidad y eficiencia operativa.", 
+      "en": "We support your company at every stage of the technology lifecycle, ensuring sovereignty, scalability, and operational efficiency." 
+    },
+    "methodologyTitle": { "es": "Metodología Orientada a Resultados", "en": "Results-Oriented Methodology" },
+    "methodologySub": { 
+      "es": "Trabajamos bajo estándares rigurosos de arquitectura de software para garantizar proyectos entregados a tiempo, seguros y mantenibles.", 
+      "en": "We work under rigorous software architecture standards to ensure projects are delivered on time, secure, and maintainable." 
+    },
+    "methodologyCardTitle": { "es": "Soluciones Robustas y Mantenibles", "en": "Robust & Maintainable Solutions" },
+    "methodologyCardDesc": { 
+      "es": "Aplicamos principios de diseño modular e ingeniería moderna para asegurar que el software evolucione al mismo ritmo que crece tu organización.", 
+      "en": "We apply modular design principles and modern engineering to ensure your software evolves at the same pace your organization grows." 
+    },
+    "methodologyBtn": { "es": "Agendar Sesión de Diagnóstico", "en": "Schedule Diagnostic Session" },
+    "footerTitle": { "es": "Potencia tu negocio hoy mismo.", "en": "Power your business today." },
+    "footerText": {
+      "es": "Impulsamos la innovación a través de la tecnología teniendo siempre a nuestros clientes en el centro. Te ayudamos a potenciar tu negocio optimizando tiempos y recursos. Hacemos más que soluciones empresariales: hacemos que la tecnología sea parte de tu vida diaria. Tu crecimiento es nuestro verdadero valor agregado.",
+      "en": "We drive innovation through technology, always keeping our customers at the center. We help power your business by optimizing time and resources. We do more than enterprise solutions: we make technology part of your daily life. Your growth is our true added value."
+    },
+    "contactTitle": { "es": "¿Necesitas Hablar con Nosotros?", "en": "Need to Talk to Us?" },
+    "contactSubtext": {
+      "es": "Déjanos un mensaje y descubramos juntos cómo optimizar los tiempos y recursos de tu empresa.",
+      "en": "Leave us a message and let's discover together how to optimize your company's time and resources."
+    },
+    "labelEmail": { "es": "Tu Correo Electrónico:", "en": "Your Email Address:" },
+    "labelMessageService": { "es": "Consulta o Servicio de Interés:", "en": "Inquiry or Service of Interest:" },
+    "placeholderEmail": { "es": "ejemplo@empresa.com", "en": "example@company.com" },
+    "placeholderMessageServices": {
+      "es": "Platícanos sobre las necesidades de tu empresa o el servicio que requieres...",
+      "en": "Tell us about your company's needs or the service you require..."
+    },
+    "submitBtn": { "es": "Enviar Solicitud", "en": "Send Request" },
+    "copyrightServices": { "es": "© 2026 Fenixware Studio. Todos los derechos reservados.", "en": "© 2026 Fenixware Studio. All rights reserved." }
+  },
+  "servicesCarousel": [
+    {
+      "title": { "es": "Sistemas Empresariales Multiplataforma", "en": "Cross-Platform Enterprise Systems" },
+      "desc": {
+        "es": "Despliegue de aplicaciones nativas y web orientadas a alto rendimiento, accesibles desde cualquier dispositivo.",
+        "en": "Deployment of high-performance native and web applications, accessible from any device."
+      },
+      "link": "#seccion-valor",
+      "btnText": { "es": "Ver Servicios", "en": "View Services" }
+    },
+    {
+      "title": { "es": "Desarrollo de Software a la Medida", "en": "Custom Software Development" },
+      "desc": {
+        "es": "Diseñamos y construimos soluciones adaptadas a la lógica y flujos de trabajo específicos de tu empresa.",
+        "en": "We design and build solutions tailored specifically to your company's logic and workflows."
+      },
+      "link": "#seccion-valor",
+      "btnText": { "es": "Explorar Soluciones", "en": "Explore Solutions" }
+    },
+    {
+      "title": { "es": "Consultoría y Arquitectura de TI", "en": "IT Consulting & Architecture" },
+      "desc": {
+        "es": "Asesoría especializada para optimizar infraestructura, migración a la nube y modernización de sistemas.",
+        "en": "Specialized consulting to optimize infrastructure, cloud migration, and system modernization."
+      },
+      "link": "#seccion-valor",
+      "btnText": { "es": "Solicitar Asesoría", "en": "Request Consulting" }
+    }
+  ],
+  "servicesPageList": [
+    {
+      "icon": "fas fa-desktop",
+      "title": { "es": "Desarrollo Multiplataforma", "en": "Cross-Platform Development" },
+      "shortDesc": {
+        "es": "Construcción de aplicaciones nativas para escritorio (Windows/Linux/macOS), móviles y web integrados bajo un código base eficiente.",
+        "en": "Building native desktop (Windows/Linux/macOS), mobile, and web applications integrated under an efficient codebase."
+      },
+      "modalTitle": { "es": "Desarrollo de Sistemas Empresariales Multiplataforma", "en": "Cross-Platform Enterprise Systems Development" },
+      "image": "https://images.unsplash.com/photo-1551288049-bebda4e38f71?auto=format&fit=crop&w=800&q=80",
+      "modalDesc": {
+        "es": "Diseñamos ecosistemas multiplataforma unificados. Garantizamos que tus colaboradores y clientes puedan interactuar con el sistema desde aplicaciones de escritorio, móviles o navegadores web, manteniendo consistencia visual, seguridad y sincronización de datos en tiempo real.",
+        "en": "We design unified cross-platform ecosystems. We guarantee that your team and clients can interact with the system from desktop, mobile, or web applications, maintaining visual consistency, security, and real-time data sync."
+      }
+    },
+    {
+      "icon": "fas fa-cubes",
+      "title": { "es": "Software a la Medida", "en": "Custom Software" },
+      "shortDesc": {
+        "es": "Creación de herramientas digitales desde cero, alineadas exactamente a tus reglas de negocio y procesos internos.",
+        "en": "Creation of custom digital tools built from scratch, tailored exactly to your business rules and internal workflows."
+      },
+      "modalTitle": { "es": "Desarrollo de Software a la Medida", "en": "Custom Software Development" },
+      "image": "https://images.unsplash.com/photo-1522071820081-009f0129c71c?auto=format&fit=crop&w=800&q=80",
+      "modalDesc": {
+        "es": "Cuando las soluciones comerciales no se adaptan a tu operación, construimos la solución exacta que necesitas. Analizamos tus procesos operativos, automatizamos tareas repetitivas e integramos bases de datos y APIs propietarias con metodologías de desarrollo ágiles y código limpio.",
+        "en": "When off-the-shelf software falls short, we build the exact solution you need. We analyze your operations, automate repetitive tasks, and integrate proprietary databases and APIs using agile methodologies and clean code."
+      }
+    },
+    {
+      "icon": "fas fa-user-gear",
+      "title": { "es": "Consultoría de TI", "en": "IT Consulting" },
+      "shortDesc": {
+        "es": "Evaluación de arquitectura, optimización de infraestructura, seguridad de la información y estrategia tecnológica.",
+        "en": "Architecture evaluation, infrastructure optimization, information security, and tech strategy."
+      },
+      "modalTitle": { "es": "Consultoría en Tecnologías de la Información", "en": "Information Technology Consulting" },
+      "image": "https://images.unsplash.com/photo-1454165804606-c3d57bc86b40?auto=format&fit=crop&w=800&q=80",
+      "modalDesc": {
+        "es": "Te ayudamos a tomar decisiones tecnológicas acertadas. Analizamos tu infraestructura actual, diagnosticamos cuellos de botella en el rendimiento, diseñamos arquitecturas escalables y te guiamos en procesos de transformación digital e integración de nube.",
+        "en": "We help you make sound technology decisions. We analyze your current infrastructure, diagnose performance bottlenecks, design scalable architectures, and guide you through digital transformation and cloud integration."
+      }
+    }
+  ]
+}

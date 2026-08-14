@@ -1,3 +1,5 @@
+
+
 document.addEventListener('DOMContentLoaded', () => {
     const modal = document.getElementById('product-modal');
     const modalTitle = document.getElementById('modal-title');

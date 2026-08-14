@@ -1,0 +1,147 @@
+{
+  "ui": {
+    "navProducts": { "es": "Productos", "en": "Products" },
+    "navServices": { "es": "Servicios", "en": "Services" },
+    "navContact": { "es": "Contacto", "en": "Contact" },
+    "navContributions": { "es": "Aportes", "en": "Contributions" },
+    "productsCatalogTitle": { "es": "Catálogo de Soluciones de Software", "en": "Software Solutions Catalog" },
+    "productsCatalogSub": { 
+      "es": "Diseñamos y construimos tecnología nativa orientada al rendimiento, la productividad y el valor de negocio.", 
+      "en": "We design and build native technology focused on performance, productivity, and business value." 
+    },
+    "infraTitle": { "es": "Infraestructura Integrada Fenixware Studio", "en": "Integrated Fenixware Studio Infrastructure" },
+    "infraSub": { 
+      "es": "Todas nuestras herramientas están concebidas para comunicarse entre sí, asegurando rendimiento, soberanía de datos y una experiencia fluida.", 
+      "en": "All our tools are designed to communicate with each other, ensuring performance, data sovereignty, and a seamless experience." 
+    },
+    "infraCardTitle": { "es": "Ecosistema de Software Modular", "en": "Modular Software Ecosystem" },
+    "infraCardDesc": { 
+      "es": "Desde el punto de venta en tienda física (POS) conectado con la contabilidad en tiempo real (ERP), hasta herramientas especializadas para desarrolladores e industrias creativas.", 
+      "en": "From physical store point-of-sale (POS) connected to real-time accounting (ERP), to specialized tools for developers and creative industries." 
+    },
+    "infraBtn": { "es": "Agendar una Demostración", "en": "Schedule a Demo" },
+    "footerTitle": { "es": "Potencia tu negocio hoy mismo.", "en": "Power your business today." },
+    "footerText": {
+      "es": "Impulsamos la innovación a través de la tecnología teniendo siempre a nuestros clientes en el centro. Te ayudamos a potenciar tu negocio optimizando tiempos y recursos. Hacemos más que soluciones empresariales: hacemos que la tecnología sea parte de tu vida diaria. Tu crecimiento es nuestro verdadero valor agregado.",
+      "en": "We drive innovation through technology, always keeping our customers at the center. We help power your business by optimizing time and resources. We do more than enterprise solutions: we make technology part of your daily life. Your growth is our true added value."
+    },
+    "contactTitle": { "es": "¿Necesitas Hablar con Nosotros?", "en": "Need to Talk to Us?" },
+    "contactSubtext": {
+      "es": "Déjanos un mensaje y descubramos juntos cómo optimizar los tiempos y recursos de tu empresa.",
+      "en": "Leave us a message and let's discover together how to optimize your company's time and resources."
+    },
+    "labelEmail": { "es": "Tu Correo Electrónico:", "en": "Your Email Address:" },
+    "labelMessage": { "es": "Consulta o Proyecto:", "en": "Query or Project:" },
+    "placeholderEmail": { "es": "ejemplo@empresa.com", "en": "example@company.com" },
+    "placeholderMessageProducts": {
+      "es": "Describe brevemente el producto o servicio sobre el que deseas consultar...",
+      "en": "Briefly describe the product or service you wish to inquire about..."
+    },
+    "submitBtn": { "es": "Enviar Solicitud", "en": "Send Request" },
+    "copyrightProducts": { "es": "© 2026 Fenixware Studio. Todos los derechos reservados.", "en": "© 2026 Fenixware Studio. All rights reserved." }
+  },
+  "productsCarousel": [
+    {
+      "id": "slide1",
+      "title": { "es": "ERP Corporativo de Alta Escalabilidad", "en": "High-Scalability Enterprise ERP" },
+      "desc": {
+        "es": "Centraliza finanzas, inventarios y operaciones en una plataforma unificada para tu empresa.",
+        "en": "Centralize finances, inventory, and operations into a single unified platform for your company."
+      },
+      "link": "#seccion-valor",
+      "btnText": { "es": "Conocer ERP", "en": "Learn About ERP" }
+    },
+    {
+      "id": "slide2",
+      "title": { "es": "Sistema Punto de Venta (POS)", "en": "Point of Sale System (POS)" },
+      "desc": {
+        "es": "Agiliza tus ventas en mostrador, control de caja y facturación con velocidad y estabilidad.",
+        "en": "Streamline counter sales, register management, and invoicing with speed and stability."
+      },
+      "link": "#seccion-valor",
+      "btnText": { "es": "Ver Solución POS", "en": "View POS Solution" }
+    },
+    {
+      "id": "slide3",
+      "title": { "es": "Reproductor de Música Multiplataforma", "en": "Cross-Platform Music Player" },
+      "desc": {
+        "es": "Experiencia de audio de alto rendimiento, gestión de bibliotecas y sonido envolvente.",
+        "en": "High-performance audio experience, library management, and immersive sound."
+      },
+      "link": "#seccion-valor",
+      "btnText": { "es": "Explorar App", "en": "Explore App" }
+    },
+    {
+      "id": "slide4",
+      "title": { "es": "IDE con Inteligencia Artificial Integrada", "en": "IDE with Integrated AI" },
+      "desc": {
+        "es": "Acelera la creación de software con un entorno de desarrollo guiado por orquestación IA local.",
+        "en": "Accelerate software creation with a development environment guided by local AI orchestration."
+      },
+      "link": "#seccion-valor",
+      "btnText": { "es": "Descubrir IDE", "en": "Discover IDE" }
+    }
+  ],
+  "productsPageList": [
+    {
+      "id": "erp",
+      "icon": "fas fa-chart-line",
+      "title": { "es": "ERP Corporativo", "en": "Corporate ERP" },
+      "shortDesc": {
+        "es": "Gestión integral de finanzas, inventarios, compras y facturación con trazabilidad completa y arquitectura en la nube.",
+        "en": "Comprehensive management of finances, inventory, purchasing, and invoicing with end-to-end traceability and cloud architecture."
+      },
+      "modalTitle": { "es": "ERP Corporativo Avanzado", "en": "Advanced Corporate ERP" },
+      "image": "https://images.unsplash.com/photo-1460925895917-afdab827c52f?auto=format&fit=crop&w=800&q=80",
+      "modalDesc": {
+        "es": "Columna vertebral para la gestión empresarial. Ofrece control multidominio de inventarios, contabilidad en tiempo real, emisión de facturación electrónica y paneles ejecutivos con métricas consolidadas. Ideal para empresas en crecimiento y corporativos.",
+        "en": "The backbone of enterprise management. Offers multi-domain inventory control, real-time accounting, electronic invoicing, and executive dashboards with consolidated metrics. Ideal for growing businesses and corporations."
+      }
+    },
+    {
+      "id": "pos",
+      "icon": "fas fa-cash-register",
+      "title": { "es": "Sistema POS (Punto de Venta)", "en": "POS System (Point of Sale)" },
+      "shortDesc": {
+        "es": "Cobros ultrarrápidos, sincronización de inventario en tiempo real, múltiples métodos de pago y soporte offline.",
+        "en": "Ultra-fast checkout, real-time inventory sync, multiple payment methods, and offline support."
+      },
+      "modalTitle": { "es": "Sistema POS para Comercio y Servicios", "en": "POS System for Retail & Services" },
+      "image": "https://images.unsplash.com/photo-1556742049-0a674686411d?auto=format&fit=crop&w=800&q=80",
+      "modalDesc": {
+        "es": "Diseñado para la máxima velocidad en caja. Soporta lector de código de barras, impresoras térmicas, aperturas/cierres de turno, facturación rápida y funciona incluso si falla la conexión a internet mediante sincronización diferida.",
+        "en": "Engineered for maximum checkout speed. Supports barcode scanners, thermal printers, shift openings/closings, quick invoicing, and works offline through deferred synchronization."
+      }
+    },
+    {
+      "id": "music-app",
+      "icon": "fas fa-music",
+      "title": { "es": "App Móvil de Música", "en": "Mobile Music App" },
+      "shortDesc": {
+        "es": "Reproductor móvil nativo de alta fidelidad, ecualización avanzada, soporte para MIDI y gestión local/cloud.",
+        "en": "Native high-fidelity mobile player, advanced EQ, MIDI support, and local/cloud management."
+      },
+      "modalTitle": { "es": "Reproductor de Audio Multiplataforma", "en": "Cross-Platform Audio Player" },
+      "image": "https://images.unsplash.com/photo-1511671782779-c97d3d27a1d4?auto=format&fit=crop&w=800&q=80",
+      "modalDesc": {
+        "es": "Aplicación móvil nativa optimizada para reproducción continua, procesamiento de señal digital (DSP), integración con periféricos MIDI, generación de listas inteligentes y soporte para reproducción de alta resolución offline.",
+        "en": "Native mobile app optimized for gapless playback, digital signal processing (DSP), MIDI peripheral integration, smart playlist generation, and offline hi-res audio support."
+      }
+    },
+    {
+      "id": "ide-ai",
+      "icon": "fas fa-code",
+      "title": { "es": "IDE de Desarrollo con IA", "en": "AI-Powered Development IDE" },
+      "shortDesc": {
+        "es": "Entorno de desarrollo de nueva generación con orquestación de LLMs locales y autocompletado consciente del contexto.",
+        "en": "Next-generation development environment featuring local LLM orchestration and context-aware autocompletion."
+      },
+      "modalTitle": { "es": "IDE con Asistencia de IA Integrada", "en": "IDE with Integrated AI Assistance" },
+      "image": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80",
+      "modalDesc": {
+        "es": "Un IDE diseñado para desarrolladores exigentes. Integra un motor de inteligencia artificial supervisado para refactorización de código, generación de arquitectura basada en intenciones, pruebas unitarias automáticas y ejecución de modelos locales con máxima privacidad.",
+        "en": "An IDE tailored for demanding software engineers. Features a supervised AI engine for code refactoring, intent-driven architecture generation, automated unit testing, and private local LLM execution."
+      }
+    }
+  ]
+}

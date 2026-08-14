@@ -7,224 +7,113 @@
     <title>Fenixware | Innovación Digital y Soluciones Tecnológicas</title>
     <!-- Enlazamos nuestra hoja de estilos -->
     <link rel="stylesheet" href="assets/css/index.css">
-    <!-- Iconos de Font Awesome (librería externa para iconos como redes sociales) -->
+    <!-- Iconos de Font Awesome -->
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
 </head>
 <body class="page-body">
 
-    <!-- 🔴 HEADER: Bloque de Navegación (Color Rojo) -->
-<header class="main-header">
-    <div class="container header-content">
-        <a href="#" class="logo">
-            <!-- Reemplaza la ruta de 'src' por la ubicación real de tu ícono/logo -->
-            <img src="./assets/img/oficial.png" class="logo-img">
-            <span>Fenixware Studio</span>
-        </a>
-        <nav class="main-nav">
-            <ul>
-                <li><a href="./products.html">Productos</a></li>
-                <li><a href="./services.html">Servicios</a></li>
-                <!-- En el Home, apuntamos al anchor del footer -->
-                <li><a href="#contacto" class="active">Contacto</a></li> 
-                <li><a href="./us.html">Aportes</a></li>
-            </ul>
-        </nav>
-    </div>
-</header>
+    <!-- 🔴 HEADER: Bloque de Navegación -->
+    <header class="main-header">
+        <div class="container header-content">
+            <a href="#" class="logo">
+                <img src="./assets/img/oficial.png" class="logo-img" alt="Logo Fenixware">
+                <span>Fenixware Studio</span>
+            </a>
+            <nav class="main-nav">
+                <ul>
+                    <li><a href="./products.html" data-i18n="navProducts">Productos</a></li>
+                    <li><a href="./services.html" data-i18n="navServices">Servicios</a></li>
+                    <li><a href="#contacto" class="active" data-i18n="navContact">Contacto</a></li> 
+                    <li><a href="./us.html" data-i18n="navContributions">Aportes</a></li>
+                    <!-- Selector de Idioma -->
+                    <li>
+                        <select id="lang-selector" class="lang-dropdown" style="background: transparent; color: #fff; border: 1px solid rgba(255,255,255,0.3); border-radius: 4px; padding: 2px 6px; cursor: pointer;">
+                            <option value="es" style="color: #000;">ES</option>
+                            <option value="en" style="color: #000;">EN</option>
+                        </select>
+                    </li>
+                </ul>
+            </nav>
+        </div>
+    </header>
 
-
-    <!-- ⚪ MAIN BODY: Contenido Principal (Fondo Blanco) -->
+    <!-- ⚪ MAIN BODY: Contenido Principal -->
     <main class="body-content">
 
+        <!-- SECCIÓN 1: CARRUSEL DE BANNERS -->
+        <div class="carousel-container">
+            <input type="radio" name="carousel" id="slide1" checked>
+            <input type="radio" name="carousel" id="slide2">
+            <input type="radio" name="carousel" id="slide3">
 
-        <!-- SECCIÓN 1: CARRUSEL DE BANNERS (EL NUEVO ENFOQUE) -->
-<div class="carousel-container">
-  <!-- Controles de navegación -->
-  <input type="radio" name="carousel" id="slide1" checked>
-  <input type="radio" name="carousel" id="slide2">
-  <input type="radio" name="carousel" id="slide3">
+            <!-- Lista de Banners (Se inyecta dinámicamente) -->
+            <div class="carousel-slides" id="dynamic-carousel-container"></div>
 
-  <!-- Lista de Banners -->
-  <div class="carousel-slides">
-    
-    <!-- Banner 1 -->
-    <div class="slide slide-1">
-      <div class="slide-overlay"></div>
-      <div class="slide-content">
-        <h2>Plataforma Cloud de Última Generación</h2>
-        <p>Optimiza tus sistemas distribuidos con alto rendimiento y escalabilidad garantizada.</p>
-        <a href="https://ejemplo.com/cloud" class="btn-primary">Saber más</a>
-      </div>
-    </div>
-
-    <!-- Banner 2 -->
-    <div class="slide slide-2">
-      <div class="slide-overlay"></div>
-      <div class="slide-content">
-        <h2>Arquitectura Multiplataforma</h2>
-        <p>Desarrolla aplicaciones robustas para escritorio y móviles desde un mismo código base.</p>
-        <a href="https://ejemplo.com/arquitectura" class="btn-primary">Ver Soluciones</a>
-      </div>
-    </div>
-
-    <!-- Banner 3 -->
-    <div class="slide slide-3">
-      <div class="slide-overlay"></div>
-      <div class="slide-content">
-        <h2>Automatización y Agentes AI</h2>
-        <p>Implementa flujos de trabajo soberanos ejecutados localmente en tus propios entornos.</p>
-        <a href="https://ejemplo.com/ai" class="btn-primary">Explorar Documentación</a>
-      </div>
-    </div>
-
-  </div>
-
-  <!-- Indicadores inferiores -->
-  <div class="carousel-indicators">
-    <label for="slide1" class="indicator"></label>
-    <label for="slide2" class="indicator"></label>
-    <label for="slide3" class="indicator"></label>
-  </div>
-</div>
-
-
-
-
-
-
+            <!-- Indicadores inferiores -->
+            <div class="carousel-indicators">
+                <label for="slide1" class="indicator"></label>
+                <label for="slide2" class="indicator"></label>
+                <label for="slide3" class="indicator"></label>
+            </div>
+        </div>
 
         <!-- SECCIÓN 2: TARJETAS (Misión y Propuesta de Valor) -->
         <section id="seccion-valor" class="section-padding alt-background">
             <div class="container">
-                <h2>¿Qué hace Fenixware? Tu Socio Tecnológico Integral.</h2>
-                <div class="card-grid">
-                    <!-- Tarjeta 1: Consultoría Estratégica -->
-                    <div class="card-item">
-                        <i class="fas fa-puzzle-piece icon-large"></i>
-                        <h3>Consultoría Estratégica</h3>
-                        <p>Ayudamos a mapear y resolver los puntos de fricción en tu modelo de negocio, garantizando un crecimiento sostenible.</p>
-                        <!-- Enlace comercial: Página de servicios/consultoría -->
-                        <a href="./servicios.html" class="cta-button secondary-btn">Ver Servicios</a>
-                    </div >
-                    <!-- Tarjeta 2: Desarrollo a Medida -->
-                    <div class="card-item">
-                        <i class="fas fa-code icon-large"></i>
-                        <h3>Desarrollo a Medida</h3>
-                        <p>Construimos plataformas digitales robustas, escalables y optimizadas para la mejor experiencia de usuario.</p>
-                         <!-- Enlace comercial: Página de productos -->
-                        <a href="./productos.html" class="cta-button secondary-btn">Ver Portafolio</a>
-                    </div >
-                    <!-- Tarjeta 3: Transformación Digital -->
-                    <div class="card-item">
-                        <i class="fas fa-chart-line icon-large"></i>
-                        <h3>Transformación Digital</h3>
-                        <p>Llevamos tu empresa del papel a la nube, integrando tecnología de punta para maximizar la eficiencia operativa.</p>
-                         <!-- Enlace comercial: Página de aportes o contacto -->
-                        <a href="./aportes.html" class="cta-button secondary-btn">Contáctanos</a>
-                    </div >
-                </div>
+                <h2 data-i18n="sectionValorTitle"></h2>
+                <div class="card-grid" id="dynamic-value-cards"></div>
             </div>
         </section>
 
-       
-<!-- SECCIÓN 3: PRODUCTOS INSIGNIA (Resumen Visual) -->
-<section id="seccion-insignia" class="section-padding">
-    <div class="container">
-        <h2>Productos Insignia que Marcan la Diferencia</h2>
-        <div class="grid-gallery">
-            <!-- Producto Estrella 1 -->
-            <article class="product-card insignia">
-                <img src="https://media.istockphoto.com/id/2193427065/photo/enterprise-resource-planning-concept-businessman-using-tablet-and-laptop-for-business.jpg?s=1024x1024&w=is&k=20&c=u9rMmNprAJcWLUqqaBECtzpt_lz6XgWvvyDznT7Biyw=" alt="Gestión de Identidad Corporativa Fenixware">
-                <h3>Empresarial</h3>
-                <p>Asegura la cohesión y reputación online de tu marca con sistemas robustos.</p>
-                <a href="#" 
-                   class="cta-button tertiary-btn open-modal-btn"
-                   data-title="Soluciones Empresariales"
-                   data-img="./assets/img/img-barda-0001.jpg"
-                   data-desc="Nuestra familia de aplicaciones que conforman el Kaise ERP, son las herramientas que te ayudan a administrar tu negocio, tu logistica, tu dinero. Cada actualizacion trae mas que mejoras es pensada para mejorar tu experiencia ">
-                   Más Info
-                </a>
-            </article>
+        <!-- SECCIÓN 3: PRODUCTOS INSIGNIA -->
+        <section id="seccion-insignia" class="section-padding">
+            <div class="container">
+                <h2 data-i18n="sectionInsigniaTitle"></h2>
+                <div class="grid-gallery" id="dynamic-insignia-products"></div>
+            </div>
+        </section>
 
-            <!-- Producto Estrella 2 -->
-            <article class="product-card insignia">
-                <img src="https://fastly.picsum.photos/id/445/4256/2819.jpg?hmac=99qT1IPidZrzaXTgG1ixRRVwElWXUlNepU2k692G44c" alt="Automatización de Procesos Empresariales">
-                <h3>Productividad</h3>
-                <p>Digitaliza y agiliza cada proceso interno, reduciendo errores humanos y tiempos muertos.</p>
-                <a href="#" 
-                   class="cta-button tertiary-btn open-modal-btn"
-                   data-title="Workflow Automatizado (BPM)"
-                   data-img="./assets/img/img-barda-0002.jpg"
-                   data-desc="Digitaliza tus flujos de trabajo con nuestro motor BPM. Integra agentes de procesamiento, reduce costos operativos y genera trazabilidad completa de cada tarea ejecutada.">
-                   Más Info
-                </a>
-            </article>
-
-            <!-- Producto Estrella 3 -->
-            <article class="product-card insignia">
-                <img src="assets/img/img_platform_design_2.png" alt="Inteligencia de Datos y BI">
-                <h3>Multiplataforma</h3>
-                <p>Toma decisiones basadas en datos reales y predecibles, no en la intuición.</p>
-                <a href="#" 
-                   class="cta-button tertiary-btn open-modal-btn"
-                   data-title="Data Analytics en Tiempo Real"
-                   data-img="./assets/img/img-barda-0003.jpg"
-                   data-desc="Sistemas de Business Intelligence diseñados para procesar métricas en tiempo real. Paneles dinámicos, alertas automáticas y reportes ejecutivos listos para la toma de decisiones.">
-                   Más Info
-                </a>
-            </article>
+        <!-- ESTRUCTURA DEL MODAL -->
+        <div id="product-modal" class="modal-overlay">
+            <div class="modal-container">
+                <button class="close-modal-btn" aria-label="Cerrar modal">&times;</button>
+                <img id="modal-img" src="" alt="Imagen del Producto">
+                <h3 id="modal-title"></h3>
+                <p id="modal-desc"></p>
+            </div>
         </div>
-    </div>
-</section>
-
-<!-- ESTRUCTURA DEL MODAL (Colocar al final del HTML) -->
-<div id="product-modal" class="modal-overlay">
-    <div class="modal-container">
-        <button class="close-modal-btn" aria-label="Cerrar modal">&times;</button>
-        <img id="modal-img" src="" alt="Imagen del Producto">
-        <h3 id="modal-title"></h3>
-        <p id="modal-desc"></p>
-    </div>
-</div>
-
 
     </main>
 
-
-    <!-- ⚫ FOOTER: Negro Opaco (Estructura Vertical Final) -->
+    <!-- ⚫ FOOTER: Negro Opaco -->
     <footer class="main-footer">
         <div class="container footer-grid">
             
             <!-- BLOQUE 1: Información de la Empresa -->
             <div class="footer-info">
-                <h3>Potencia tu negocio hoy mismo.</h3>
-                <p>
-Impulsamos la innovación a través de la tecnología teniendo siempre a nuestros clientes en el centro. 
-Te ayudamos a potenciar tu negocio optimizando tiempos y recursos. Hacemos más que soluciones empresariales: 
-hacemos que la tecnología sea parte de tu vida diaria. Tu crecimiento es nuestro verdadero valor agregado.
-                </p>
-            </div >
+                <h3 data-i18n="footerTitle"></h3>
+                <p data-i18n="footerText"></p>
+            </div>
 
-            <!-- BLOQUE 2: Formulario de Contacto (Aquí usamos el formulario funcional) -->
+            <!-- BLOQUE 2: Formulario de Contacto -->
             <div class="footer-contact" id="contacto">
-                <h4>¿Necesitas Hablar con Nosotros?</h4>
-                <p>Hacemos más que desarrollar soluciones empresariales: hacemos que la tecnología simplifique tu vida diaria. Déjanos un mensaje y descubramos juntos cómo optimizar los tiempos y recursos de tu empresa.</p>
+                <h4 data-i18n="contactTitle"></h4>
+                <p data-i18n="contactSubtext"></p>
                 <form action="https://formspree.io/f/xaeweglb" method="POST" class="contact-form"> 
                     
-                    <!-- Campos adaptados al Español, con placeholder claro -->
                     <div class="input-group">
-                        <label for="email_name">Tu Correo Electrónico:</label>
-                        <input type="email" id="email_name" name="email" required placeholder="ejemplo@empresa.com">
-                    </div >
-
-                    <div class="input-group">
-                        <label for="message_content">Consulta o Proyecto:</label>
-                        <textarea id="message_content" name="mensaje" rows="4" placeholder="Describe brevemente el proyecto que tienes en mente..."></textarea>
+                        <label for="email_name" data-i18n="labelEmail"></label>
+                        <input type="email" id="email_name" name="email" required data-i18n-placeholder="placeholderEmail">
                     </div>
 
-                    <button type="submit" class="cta-button primary-btn small-form-btn">Enviar Solicitud</button>
+                    <div class="input-group">
+                        <label for="message_content" data-i18n="labelMessage"></label>
+                        <textarea id="message_content" name="mensaje" rows="4" data-i18n-placeholder="placeholderMessage"></textarea>
+                    </div>
+
+                    <button type="submit" class="cta-button primary-btn small-form-btn" data-i18n="submitBtn"></button>
                 </form>
-            </div >
+            </div>
 
             <!-- BLOQUE 3: Redes Sociales -->
             <div class="footer-social">
@@ -235,16 +124,15 @@ hacemos que la tecnología sea parte de tu vida diaria. Tu crecimiento es nuestr
                         <a href="#" title="Instagram"><i class="fab fa-instagram"></i></a>
                     </div>
                 </center>
-
             </div>
 
         </div>
-        <!-- Copyright (Bloque final, separado del grid) -->
-        <div class="copyright">
-            &copy; 2024 Fenixware. Todos los derechos reservados.
-        </div>
+
+        <!-- Copyright -->
+        <div class="copyright" data-i18n="copyright"></div>
     </footer>
 
     <script src="assets/js/scripts.js"></script>
+    <script src="assets/js/info.js"></script>
 </body>
 </html>
